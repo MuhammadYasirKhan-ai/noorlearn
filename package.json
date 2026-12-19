@@ -1,0 +1,8 @@
+{
+  "name": "noorlearn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NoorLearn — multilingual, explainable AI study companion (Ryze Hacks 2026)",
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
