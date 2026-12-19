@@ -21,7 +21,7 @@ lives only in a server environment variable, never in this repo or the browser. 
 interface contains no credential fields at all — students just tap **Enhance with Gemini**. Either way, NoorLearn shows *why* it chose
 every summary sentence and key term.
 
-**Live demo:** `[PASTE YOUR LIVE VERCEL URL HERE]` · **Code:** `[PASTE YOUR GITHUB REPO URL HERE]`
+**Live demo:** https://noorlearn-flax.vercel.app · **Code:** https://github.com/MuhammadYasirKhan-ai/noorlearn
 · Deployment guide: [`DEPLOY.md`](DEPLOY.md)
 
 ---
